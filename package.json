@@ -16,9 +16,9 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "eslint": "10.13.0",
-    "extensionless": "2.0.6",
-    "globals": "17.13.0",
+    "eslint": "10.17.0",
+    "extensionless": "2.1.2",
+    "globals": "17.15.0",
     "npm-check-updates": "23.1.1",
     "pug-lint": "2.7.0"
   },
